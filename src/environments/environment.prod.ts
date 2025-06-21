@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  apiBaseUrl: 'https://api.bigbisort.com/api'  // 👈 Example production URL
 };

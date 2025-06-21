@@ -1,0 +1,33 @@
+<div class="buyer-dashboard-container">
+  <aside class="sidebar">
+    <div class="tab selected">Orders</div>
+    <div class="tab">Enquiry</div>
+    <div class="tab">History</div>
+    <div class="tab">Watch list</div>
+    <div class="tab">Help desk</div>
+  </aside>
+
+  <main class="order-section">
+    <h2>Orders</h2>
+
+    <div class="order-row header">
+      <span>S.no</span>
+      <span>Product ID</span>
+      <span>Product Name</span>
+      <span>Order Date</span>
+      <span>Payment Method</span>
+      <span>Product Quantity</span>
+      <span>Order Status</span>
+    </div>
+
+    <div class="order-row" *ngFor="let order of orders; let i = index">
+      <span>{{ i + 1 }}</span>
+      <span>{{ order.productId }}</span>
+      <span>{{ order.productName }}</span>
+      <span>{{ order.orderDate }}</span>
+      <span>{{ order.paymentMethod }}</span>
+      <span>{{ order.quantity }}</span>
+      <span><span class="status-dot"></span></span>
+    </div>
+  </main>
+</div>
